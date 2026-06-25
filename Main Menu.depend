@@ -1,0 +1,527 @@
+# depslib dependency file v1.0
+1705094685 source:c:\users\victor\documents\coding\c\main menu\main.c
+	<SDL.h>
+	<SDL_gfxPrimitives.h>
+	<math.h>
+	"main.h"
+	"menu/menu.h"
+
+1350247588 c:\users\victor\documents\coding\sdl\include\sdl.h
+	"SDL_main.h"
+	"SDL_stdinc.h"
+	"SDL_audio.h"
+	"SDL_cdrom.h"
+	"SDL_cpuinfo.h"
+	"SDL_endian.h"
+	"SDL_error.h"
+	"SDL_events.h"
+	"SDL_loadso.h"
+	"SDL_mutex.h"
+	"SDL_rwops.h"
+	"SDL_thread.h"
+	"SDL_timer.h"
+	"SDL_video.h"
+	"SDL_version.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247594 c:\users\victor\documents\coding\sdl\include\sdl_main.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247596 c:\users\victor\documents\coding\sdl\include\sdl_stdinc.h
+	"SDL_config.h"
+	<sys/types.h>
+	<stdio.h>
+	<stdlib.h>
+	<stddef.h>
+	<stdarg.h>
+	<stdlib.h>
+	<malloc.h>
+	<stddef.h>
+	<stdarg.h>
+	<memory.h>
+	<string.h>
+	<strings.h>
+	<inttypes.h>
+	<stdint.h>
+	<ctype.h>
+	<iconv.h>
+	"begin_code.h"
+	<alloca.h>
+	<malloc.h>
+	<malloc.h>
+	<malloc.h>
+	<stdlib.h>
+	"close_code.h"
+
+1700966426 c:\users\victor\documents\coding\sdl\include\sdl_config.h
+	"SDL_platform.h"
+	<stdarg.h>
+
+1350247596 c:\users\victor\documents\coding\sdl\include\sdl_platform.h
+
+1350247588 c:\users\victor\documents\coding\sdl\include\begin_code.h
+
+1350247588 c:\users\victor\documents\coding\sdl\include\close_code.h
+
+1350247590 c:\users\victor\documents\coding\sdl\include\sdl_audio.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_endian.h"
+	"SDL_mutex.h"
+	"SDL_thread.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247592 c:\users\victor\documents\coding\sdl\include\sdl_error.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247592 c:\users\victor\documents\coding\sdl\include\sdl_endian.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247594 c:\users\victor\documents\coding\sdl\include\sdl_mutex.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247596 c:\users\victor\documents\coding\sdl\include\sdl_thread.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_mutex.h"
+	"begin_code.h"
+	<process.h>
+	"close_code.h"
+
+1350247596 c:\users\victor\documents\coding\sdl\include\sdl_rwops.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247590 c:\users\victor\documents\coding\sdl\include\sdl_cdrom.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247592 c:\users\victor\documents\coding\sdl\include\sdl_cpuinfo.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247592 c:\users\victor\documents\coding\sdl\include\sdl_events.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_active.h"
+	"SDL_keyboard.h"
+	"SDL_mouse.h"
+	"SDL_joystick.h"
+	"SDL_quit.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247588 c:\users\victor\documents\coding\sdl\include\sdl_active.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247594 c:\users\victor\documents\coding\sdl\include\sdl_keyboard.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_keysym.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247594 c:\users\victor\documents\coding\sdl\include\sdl_keysym.h
+
+1350247594 c:\users\victor\documents\coding\sdl\include\sdl_mouse.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247598 c:\users\victor\documents\coding\sdl\include\sdl_video.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247592 c:\users\victor\documents\coding\sdl\include\sdl_joystick.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247596 c:\users\victor\documents\coding\sdl\include\sdl_quit.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+
+1350247594 c:\users\victor\documents\coding\sdl\include\sdl_loadso.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247598 c:\users\victor\documents\coding\sdl\include\sdl_timer.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247598 c:\users\victor\documents\coding\sdl\include\sdl_version.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1336999406 c:\users\victor\documents\coding\sdl\include\sdl_gfxprimitives.h
+	<math.h>
+	"SDL.h"
+
+1702322310 source:c:\users\victor\documents\coding\c\main menu\mainmenu\settings\settings.c
+	"../../main.h"
+
+1702944082 source:c:\users\victor\documents\coding\c\main menu\mainmenu\mainmenu.c
+	"menu.h"
+
+1705000556 c:\users\victor\documents\coding\c\main menu\main.h
+	<SDL.h>
+
+1702944082 c:\users\victor\documents\coding\c\main menu\mainmenu\mainmenu.c
+	"menu.h"
+
+1702063118 c:\users\victor\documents\coding\c\main menu\mainmenu\settings\settings.c
+
+1702944063 source:c:\users\victor\documents\coding\c\main menu\mainmenu\menu.c
+	<SDL.h>
+	"menu.h"
+	"../main.h"
+
+1702322845 c:\users\victor\documents\coding\c\main menu\mainmenu\menu.c
+	<SDL.h>
+	"../main.h"
+
+1702943876 c:\users\victor\documents\coding\c\main menu\mainmenu\menu.h
+	<SDL.h>
+
+1702943959 source:c:\users\victor\documents\coding\c\main menu\mainmenu\settings.c
+	"menu.h"
+
+1702943959 c:\users\victor\documents\coding\c\main menu\mainmenu\settings.c
+	"menu.h"
+
+1705087237 c:\users\victor\documents\coding\c\main menu\menu\menu.h
+	"../main.h"
+	<SDL.h>
+
+1703098996 c:\users\victor\documents\coding\c\main menu\menu\mainmenu.c
+	"menu.h"
+
+1703020984 c:\users\victor\documents\coding\c\main menu\menu\settings.c
+	"menu.h"
+
+1705094920 source:c:\users\victor\documents\coding\c\main menu\menu\mainmenu.c
+	"menu.h"
+
+1705086654 source:c:\users\victor\documents\coding\c\main menu\menu\settings.c
+	"menu.h"
+
+1705086476 source:c:\users\victor\documents\coding\c\main menu\menu\menu.c
+	<SDL.h>
+	"../main.h"
+	"menu.h"
+
+1704384432 c:\users\victor\documents\coding\c\main menu\menu\mainmenu.h
+	"menu.h"
+
+1704384443 c:\users\victor\documents\coding\c\main menu\menu\settings.h
+	"menu.h"
+
+1704384457 c:\users\victor\documents\coding\c\main menu\menu\settings2.h
+
+1704379816 source:c:\users\victor\documents\coding\c\main menu\menu\settings2.c
+	"menu.h"
+
+1705086728 source:c:\users\victor\documents\coding\c\main menu\menu\minecraft.c
+	"menu.h"
+
+1705086736 source:c:\users\victor\documents\coding\c\main menu\menu\game.c
+	"menu.h"
+
+1705094686 source:c:\documents and settings\administrator\my documents\coding\c\main menu\main.c
+	<SDL.h>
+	<SDL_gfxPrimitives.h>
+	<math.h>
+	"main.h"
+	"menu/menu.h"
+
+1350247588 c:\program files (x86)\codeblocks\mingw\include\sdl.h
+	"SDL_main.h"
+	"SDL_stdinc.h"
+	"SDL_audio.h"
+	"SDL_cdrom.h"
+	"SDL_cpuinfo.h"
+	"SDL_endian.h"
+	"SDL_error.h"
+	"SDL_events.h"
+	"SDL_loadso.h"
+	"SDL_mutex.h"
+	"SDL_rwops.h"
+	"SDL_thread.h"
+	"SDL_timer.h"
+	"SDL_video.h"
+	"SDL_version.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247594 c:\program files (x86)\codeblocks\mingw\include\sdl_main.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+	"begin_code.h"
+	"close_code.h"
+
+1696290335 c:\program files (x86)\codeblocks\mingw\include\sdl_stdinc.h
+	"SDL_config.h"
+	<sys/types.h>
+	<stdio.h>
+	<stdlib.h>
+	<stddef.h>
+	<stdarg.h>
+	<stdlib.h>
+	<malloc.h>
+	<stddef.h>
+	<stdarg.h>
+	<memory.h>
+	<string.h>
+	<strings.h>
+	<inttypes.h>
+	<stdint.h>
+	<ctype.h>
+	<iconv.h>
+	"begin_code.h"
+	<alloca.h>
+	<malloc.h>
+	<malloc.h>
+	<malloc.h>
+	<stdlib.h>
+	"close_code.h"
+
+1696290509 c:\program files (x86)\codeblocks\mingw\include\sdl_config.h
+	"SDL_platform.h"
+	<stdarg.h>
+
+1350247596 c:\program files (x86)\codeblocks\mingw\include\sdl_platform.h
+
+1341003180 c:\program files (x86)\codeblocks\mingw\include\sys\types.h
+	<_mingw.h>
+	<stddef.h>
+
+1341003170 c:\program files (x86)\codeblocks\mingw\include\_mingw.h
+
+1341003176 c:\program files (x86)\codeblocks\mingw\include\stdio.h
+	<_mingw.h>
+	<stddef.h>
+	<stdarg.h>
+	<sys/types.h>
+
+1341003176 c:\program files (x86)\codeblocks\mingw\include\stdlib.h
+	<_mingw.h>
+	<stddef.h>
+
+1341003174 c:\program files (x86)\codeblocks\mingw\include\malloc.h
+	<_mingw.h>
+	<stdlib.h>
+
+1341003174 c:\program files (x86)\codeblocks\mingw\include\memory.h
+	<string.h>
+
+1341003176 c:\program files (x86)\codeblocks\mingw\include\string.h
+	<_mingw.h>
+	<stddef.h>
+
+1341003176 c:\program files (x86)\codeblocks\mingw\include\strings.h
+	<string.h>
+
+1341003172 c:\program files (x86)\codeblocks\mingw\include\inttypes.h
+	<_mingw.h>
+	<stdint.h>
+	<stddef.h>
+
+1341003176 c:\program files (x86)\codeblocks\mingw\include\stdint.h
+	<stddef.h>
+
+1341003170 c:\program files (x86)\codeblocks\mingw\include\ctype.h
+	<_mingw.h>
+	<stddef.h>
+
+1350247588 c:\program files (x86)\codeblocks\mingw\include\begin_code.h
+
+1350247588 c:\program files (x86)\codeblocks\mingw\include\close_code.h
+
+1350247590 c:\program files (x86)\codeblocks\mingw\include\sdl_audio.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_endian.h"
+	"SDL_mutex.h"
+	"SDL_thread.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247592 c:\program files (x86)\codeblocks\mingw\include\sdl_error.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247592 c:\program files (x86)\codeblocks\mingw\include\sdl_endian.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247594 c:\program files (x86)\codeblocks\mingw\include\sdl_mutex.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247596 c:\program files (x86)\codeblocks\mingw\include\sdl_thread.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_mutex.h"
+	"begin_code.h"
+	<process.h>
+	"close_code.h"
+
+1341003174 c:\program files (x86)\codeblocks\mingw\include\process.h
+	<_mingw.h>
+	<sys/types.h>
+	<stdint.h>
+
+1350247596 c:\program files (x86)\codeblocks\mingw\include\sdl_rwops.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247590 c:\program files (x86)\codeblocks\mingw\include\sdl_cdrom.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247592 c:\program files (x86)\codeblocks\mingw\include\sdl_cpuinfo.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247592 c:\program files (x86)\codeblocks\mingw\include\sdl_events.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_active.h"
+	"SDL_keyboard.h"
+	"SDL_mouse.h"
+	"SDL_joystick.h"
+	"SDL_quit.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247588 c:\program files (x86)\codeblocks\mingw\include\sdl_active.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247594 c:\program files (x86)\codeblocks\mingw\include\sdl_keyboard.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_keysym.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247594 c:\program files (x86)\codeblocks\mingw\include\sdl_keysym.h
+
+1350247594 c:\program files (x86)\codeblocks\mingw\include\sdl_mouse.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247598 c:\program files (x86)\codeblocks\mingw\include\sdl_video.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247592 c:\program files (x86)\codeblocks\mingw\include\sdl_joystick.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247596 c:\program files (x86)\codeblocks\mingw\include\sdl_quit.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+
+1350247594 c:\program files (x86)\codeblocks\mingw\include\sdl_loadso.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247598 c:\program files (x86)\codeblocks\mingw\include\sdl_timer.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1350247598 c:\program files (x86)\codeblocks\mingw\include\sdl_version.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1336999406 c:\program files (x86)\codeblocks\mingw\include\sdl_gfxprimitives.h
+	<math.h>
+	"SDL.h"
+
+1341003174 c:\program files (x86)\codeblocks\mingw\include\math.h
+	<_mingw.h>
+
+1705000558 c:\documents and settings\administrator\my documents\coding\c\main menu\main.h
+	<SDL.h>
+
+1705087238 c:\documents and settings\administrator\my documents\coding\c\main menu\menu\menu.h
+	"../main.h"
+	<SDL.h>
+
+1705086738 source:c:\documents and settings\administrator\my documents\coding\c\main menu\menu\game.c
+	"menu.h"
+
+1705094962 source:c:\documents and settings\administrator\my documents\coding\c\main menu\menu\mainmenu.c
+	"menu.h"
+
+1705086478 source:c:\documents and settings\administrator\my documents\coding\c\main menu\menu\menu.c
+	<SDL.h>
+	"../main.h"
+	"menu.h"
+
+1705086730 source:c:\documents and settings\administrator\my documents\coding\c\main menu\menu\minecraft.c
+	"menu.h"
+
+1705086656 source:c:\documents and settings\administrator\my documents\coding\c\main menu\menu\settings.c
+	"menu.h"
+
